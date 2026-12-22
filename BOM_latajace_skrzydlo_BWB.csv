@@ -1,0 +1,72 @@
+﻿Arkusz;Nr rysunku / Grupa;Nazwa;Ilość;J.m.;Materiał / Status;Wykonanie / Uwagi;Masa 1 szt. [g] (szac.);Masa razem [g]
+Do wykonania;BWB-101;Skrzydło – płat górny (P, L);2;szt.;XPS 30 mm;Frezowanie CNC (gotowy G-code w frezowanie/gcode);35;70
+Do wykonania;BWB-102;Skrzydło – płat dolny (P, L);2;szt.;XPS 30 mm;Frezowanie CNC (gotowy G-code w frezowanie/gcode);34;68
+Do wykonania;BWB-103;Lotka – połówka górna (P, L);2;szt.;XPS 30 mm;Frezowanie CNC – programu jeszcze nie ma;3,75;7,5
+Do wykonania;BWB-104;Lotka – połówka dolna (P, L);2;szt.;XPS 30 mm;Frezowanie CNC – programu jeszcze nie ma;3,6;7,2
+Do wykonania;BWB-105;Winglet (P, L);2;szt.;XPS 5 mm;Wycięcie ręczne wg rysunku;2,7;5,4
+Do wykonania;BWB-201;Rurka główna Ø12/10, dł. 381,6;2;szt.;Rurka węglowa;Ucięcie z rurki 1 m;20,4;40,8
+Do wykonania;BWB-202;Kołek ustalający Ø5, dł. 40;2;szt.;Pręt węglowy;Ucięcie z pręta;1,2;2,4
+Do wykonania;BWB-203;Rurka lotki Ø6/4, dł. 620,8;2;szt.;Rurka węglowa;Ucięcie z rurki 1 m;15,1;30,2
+Do wykonania;BWB-204;Wałek serwa Ø6/4, dł. 47,9;2;szt.;Rurka węglowa;Ucięcie z resztek rurek 6/4;1,2;2,4
+Do wykonania;BWB-205;Żebro nasady (P, L);2;szt.;ABS;Druk FDM;19,7;39,4
+Do wykonania;BWB-301;Zabierak lotki;2;szt.;ABS;Druk FDM;0,7;1,4
+Do wykonania;BWB-302;Widełki napędu;2;szt.;ABS;Druk FDM;0,9;1,8
+Do wykonania;BWB-303;Łożysko wewnętrzne lotki (tulejka Ø9/6,2 × 10,3);2;szt.;ABS;Druk FDM;0,4;0,8
+Do wykonania;BWB-304;Łożysko zewnętrzne lotki (tulejka Ø9/6,2 × 7,6);2;szt.;ABS;Druk FDM;0,3;0,6
+Do wykonania;BWB-305;Zawias środkowy lotki;2;szt.;ABS;Druk FDM;0,9;1,8
+Do wykonania;BWB-306;Piasta serwa;2;szt.;ABS;Druk FDM;1,4;2,8
+Do wykonania;BWB-307;Uchwyt serwa (P, L – lustrzane);2;szt.;ABS;Druk FDM;2,7;5,4
+Do wykonania;BWB-308;Klapka serwa (P, L);2;szt.;ABS;Druk FDM;3,1;6,2
+Do wykonania;BWB-401;Centropłat;1;szt.;ABS;Druk FDM (duża drukarka);425;425
+Do wykonania;BWB-402;Pokrywa centropłata;1;szt.;ABS;Druk FDM;28;28
+Do wykonania;BWB-403;Mocowanie silnika;1;szt.;ABS;Druk FDM, wypełnienie 100%;13,4;13,4
+Do wykonania;BWB-501;Moduł nosa (z platformą serwa kamery);1;szt.;Żywica;Druk żywiczny (SLA);124;124
+Do wykonania;BWB-502;Pokrywka modułu nosa;1;szt.;Żywica;Druk żywiczny (SLA);13;13
+Do wykonania;BWB-503;Kopuła kamery;1;szt.;Pleksi (PMMA);Formowanie z pleksi wg rysunku;29;29
+Do wykonania;BWB-504;Jarzmo kamery (uchwyt pan/tilt);1;szt.;ABS;Druk FDM, wypełnienie 100%;2,7;2,7
+Do wykonania;BWB-505;Wspornik kamery (uchwyt pan/tilt);1;szt.;ABS;Druk FDM, wypełnienie 100%;1,9;1,9
+Do wykonania;BWB-506;Płyta elektroniki (uniwersalna, RPi 5 / własna płytka);1;szt.;ABS;Druk FDM, wypełnienie min. 40%;12,9;12,9
+Do wykonania;;RAZEM;;;;;;944
+Do kupienia;Napęd;Silnik BrotherHobby Avenger 3115 900KV;1;szt.;Masz;"ok. 125 g; mocowanie 19×19 M3 – sprawdzić na silniku";;
+Do kupienia;Napęd;"Śmigło 10"" 3-łopatowe (pusher, obrót wg silnika)";2;szt.;Masz?;Podaj skok – potrzebny do przeliczenia lotu. 1 zapasowe;;
+Do kupienia;Napęd;ESC 70 A, 6S;1;szt.;Masz;Ograniczyć gaz w FC do ok. 70%;;
+Do kupienia;Zasilanie;Akumulator 6S3P 21700, 267 Wh;1;szt.;Masz;"ok. 1350 g; sprawdzić prąd ogniw (≥ 30 A na ogniwo)";;
+Do kupienia;Zasilanie;Złącze XT90 (para);1;kpl.;Do kupienia;Akumulator – ESC;;
+Do kupienia;Zasilanie;Przewód silikonowy 12 AWG;0,5;m;Do kupienia;Akumulator – ESC;;
+Do kupienia;Sterowanie;Serwo 9 g (ok. 23×12×23 mm), metalowe zębatki;2;szt.;Do kupienia;"Model jeszcze niewybrany; piasta do dopasowania";;
+Do kupienia;Sterowanie;Przedłużacze serw 30 cm;2;szt.;Do kupienia;Od klapek do FC;;
+Do kupienia;Elektronika;Kontroler lotu (FC) do samolotu (INAV/ArduPilot);1;szt.;Do wyboru;Miejsce przed akumulatorem: ok. 116×80 mm, wys. do 80 mm;;
+Do kupienia;Elektronika;Odbiornik RC;1;szt.;Do wyboru;;;
+Do kupienia;Elektronika;Moduł GPS z kompasem;1;szt.;Do wyboru;;;
+Do kupienia;Kamera;Raspberry Pi Camera Module 3 (zalecana wersja Wide, 102°);1;szt.;Wybrana;W uchwycie pan/tilt w kopule (BWB-504/505);;
+Do kupienia;Kamera;Serwo 9 g MG90S (metalowe zębatki) do uchwytu kamery;2;szt.;Do kupienia;"Pan i tilt; orczyki jednoramienne z kompletu";;
+Do kupienia;Kamera;Taśma kamery do Raspberry Pi 5 (22-pin na 15-pin), ok. 300 mm;1;szt.;Do kupienia;"Standardowa taśma z kamery nie pasuje do RPi 5; zostawić zapas na obrót";;
+Do kupienia;Komputer;Raspberry Pi 5;1;szt.;Wybrany;Na płycie BWB-506 w module nosa (ok. 46 g);;
+Do kupienia;Komputer;Aktywne chłodzenie Raspberry Pi 5 (Active Cooler);1;szt.;Zalecane;Płytka w zamkniętym nosie – bez chłodzenia będzie się dławić;;
+Do kupienia;Elektronika;Urządzenie radiowe 100 g;1;szt.;Masz;Wymiary potrzebne do zaplanowania miejsca;;
+Do kupienia;Węgiel;Rurka węglowa Ø12/10, 1 m;1;szt.;Do kupienia;Na BWB-201 (2× 381,6 mm);;
+Do kupienia;Węgiel;Rurka węglowa Ø6/4, 1 m;2;szt.;Do kupienia;Na BWB-203 (2× 620,8) i BWB-204 (2× 47,9);;
+Do kupienia;Węgiel;Pręt węglowy Ø5, min. 100 mm;1;szt.;Do kupienia;Na BWB-202 (2× 40 mm);;
+Do kupienia;Węgiel;Pręt węglowy lub bambus Ø3, min. 150 mm;1;szt.;Opcja;Kołki wingletów (2× 55 + 2× 20 mm);;
+Do kupienia;Styrodur;Płyta XPS 30 mm, 1250×600;4;szt.;Do kupienia;Z każdej: 1 płat skrzydła 830×325 + 2 półfabrykaty lotek ok. 560×260;;
+Do kupienia;Styrodur;Płyta XPS lub Depron 5 mm;1;szt.;Do kupienia;Winglety 2× 165×142;;
+Do kupienia;Druk;Filament ABS;0,7;kg;Do kupienia;Ok. 0,55 kg części + zapas;;
+Do kupienia;Druk;Żywica do drukarki SLA;0,25;l;Do kupienia;Moduł nosa + pokrywka;;
+Do kupienia;Druk;Płyta pleksi do formowania kopuły;1;szt.;Do kupienia;Grubość wg rysunku BWB-503;;
+Do kupienia;Chemia;Żywica epoksydowa (np. 5- lub 30-minutowa);1;kpl.;Do kupienia;Rurki, kołki, wałki, sklejanie płatów;;
+Do kupienia;Chemia;Klej do styroduru (np. UHU Por);1;szt.;Do kupienia;Nie używać kleju z rozpuszczalnikiem ani CA;;
+Do kupienia;Chemia;Tkanina szklana ok. 50 g/m²;0,5;m²;Do kupienia;Winglety i narożniki;;
+Złączne;;Tulejka wtapiana M3 (krótka, ok. 5,7 mm);36;szt.;;"Moduł nosa 12 (pokrywka 4, kopuła 4, łączenie z centropłatem 4); płyta elektroniki 4; centropłat 20 (pokrywa 6, klapki serw 2×3, uchwyty serw 2×2, mocowanie silnika 4). Otwory Ø4,0; przy silniku Ø4,2";;
+Złączne;;Śruba M3×8 (imbus);14;szt.;;Mocowanie silnika do kadłuba 4, klapki serw 6, uchwyty serw 4;;
+Złączne;;Śruba M3×6 (imbus);4;szt.;;Silnik do płyty mocującej – nie dłuższe!;;
+Złączne;;Śruba M3×10 (imbus);6;szt.;;Pokrywa centropłata – długość dobrać na miejscu;;
+Złączne;;Śruba M3×8;8;szt.;;Pokrywka modułu nosa 4, kopuła 4 – długość dobrać na miejscu;;
+Złączne;;Śruba M3×12;4;szt.;;Moduł nosa do centropłatu – długość dobrać na miejscu;;
+Złączne;;Wkręt dociskowy M3×4 (bez łba);2;szt.;;Piasta serwa – klucz 1,5 mm;;
+Złączne;;Wkręty serwa;4;szt.;;Serwa lotek – zwykle w komplecie z serwem;;
+Złączne;;Wkręty z kompletu serw kamery (M2 samogwintujące);8;szt.;;Ucha serwa pan 2 i tilt 2, orczyki 2+2 (otwory nawiercić wg orczyka);;
+Złączne;;Wkręt M2×8 samogwintujący;4;szt.;;Kamera do wspornika BWB-505;;
+Złączne;;Tulejka wtapiana M2,5;4;szt.;;Dystanse płyty elektroniki pod Raspberry Pi (otwór Ø3,6 gł. 5);;
+Złączne;;Śruba M2,5×6;4;szt.;;Raspberry Pi do płyty elektroniki;;
+Złączne;;Śruba M3×20 (imbus);2;szt.;;Płyta elektroniki – przód, wkręcana od spodu kadłuba;;
+Złączne;;Śruba M3×25 (imbus);2;szt.;;Płyta elektroniki – tył, wkręcana od spodu kadłuba;;
